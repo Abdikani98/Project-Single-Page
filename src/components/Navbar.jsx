@@ -6,18 +6,18 @@ export const Navbar = ({ darkMode, setDarkMode }) => {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    // 'sticky top-0 z-50' waxay ka dhigaysaa inuu kor ku dhego markaad bogga hoos u dhigto
-    <nav className="sticky top-0 z-50 bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 shadow-sm transition-colors duration-200">
+    // 'sticky top-0 z-50' waxay ka dhigaysaa inuu kor ku dhego markaad bogga hoos u dhigtoo 
+    <nav className="sticky top-0 z-50 bg-slate-200  dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 shadow-sm transition-colors duration-200">
       
       {/* 2. Container-ka weyn ee u kala bixiya walxaha geesaha (justify-between) */}
-      <div className="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between">
+      <div className="max-w-7xl  px-4 h-16 flex items-center justify-between">
         
         {/* LOGO SECTION: Astaanta iyo Magaca */}
         <div className="flex items-center gap-2">
           <div className="p-2 bg-blue-600 text-white rounded-xl">
             <Laptop size={20} />
           </div>
-          <span className="text-xl font-bold text-slate-950 dark:text-white">E-Zone</span>
+          <span className="text-xl font-bold text-black dark:text-white">E-Zone</span>
         </div>
 
         {/* DESKTOP MENU: Kani wuxuu ka muuqdaa KALIYA Computer-ka (hidden md:flex) */}

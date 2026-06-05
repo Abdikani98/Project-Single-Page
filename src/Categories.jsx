@@ -18,7 +18,7 @@ export const Categories = () => (
       {CATS.map((cat) => {
         const Icon = cat.icon;
         return (
-          <div key={cat.name} className="group p-5 bg-white dark:bg-slate-800 rounded-2xl border border-slate-100 dark:border-slate-700/60 shadow-sm hover:shadow-md transition-all cursor-pointer">
+          <div key={cat.name} className="group p-5 bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700/60 shadow-sm hover:shadow-md transition-all cursor-pointer">
             <div className={`w-12 h-12 rounded-xl ${cat.color} text-white flex items-center justify-center mb-4 transform group-hover:scale-110 transition-transform`}>
               <Icon size={24} />
             </div>

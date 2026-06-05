@@ -4,35 +4,34 @@ import { ArrowRight, Sparkles, Star } from 'lucide-react';
 export const Hero = () => (
   <section id="home" className="relative py-12 md:py-20 lg:py-24 bg-gradient-to-br from-slate-900 via-slate-950 to-indigo-950 px-4 overflow-hidden text-white">
     
-    {/* 🌟 GADAL: XIDDIGO BADAN OO DHAQDHAQAAQAYA (STARRY NIGHT EFFECT) */}
     {/* Xiddigta 1aad */}
-    <div className="absolute top-12 left-10 text-yellow-400/30 animate-pulse [animation-duration:2s] pointer-events-none">
+    <div className="absolute top-12 left-10 text-yellow-400/30 animate-pulse [animation-duration:2s] ">
       <Star size={92} className="fill-current" />
     </div>
     {/* Xiddigta 2aad */}
-    <div className="absolute top-24 left-1/3 text-white/90 animate-ping [animation-duration:2s] pointer-events-none">
+    <div className="absolute top-24 left-1/3 text-white/90 animate-ping [animation-duration:2s] ">
       <Sparkles size={56} />
     </div>
     {/* Xiddigta 3aad */}
-    <div className="absolute bottom-16 left-[700px] text-blue-200/40 animate-pulse [animation-duration:2s] pointer-events-none">
+    <div className="absolute bottom-16 left-[700px] text-blue-200/40 animate-pulse [animation-duration:2s] ">
       <Star size={54} className="fill-current" />
     </div>
     {/* Xiddigta 4aad */}
-    <div className="absolute top-1/2 right-1/3 text-purple-400/30 animate-pulse [animation-duration:2.5s] pointer-events-none">
+    <div className="absolute top-1/2 right-1/3 text-purple-400/30 animate-pulse [animation-duration:2.5s] ">
       <Sparkles size={90} />
     </div>
     {/* Xiddigta 5aad */}
-    <div className="absolute top-8 right-16 text-yellow-300/30 animate-ping [animation-duration:5s] pointer-events-none">
+    <div className="absolute top-8 right-16 text-yellow-300/30 animate-ping [animation-duration:5s] ">
       <Star size={10} className="fill-current" />
     </div>
     {/* Xiddigta 6aad */}
-    <div className="absolute bottom-12 right-12 text-white/40 animate-pulse [animation-duration:1.5s] pointer-events-none">
+    <div className="absolute bottom-12 right-12 text-white/40 animate-pulse [animation-duration:1.5s] ">
       <Sparkles size={14} />
     </div>
 
     {/* ✨ NEON GLOWS BG (Nuruunka waaweyn ee gadaal ka garaacma) */}
-    <div className="absolute top-[-20%] left-[-10%] w-[35rem] h-[35rem] bg-blue-600/10 rounded-full blur-[140px] animate-pulse duration-[8000ms]"></div>
-    <div className="absolute bottom-[-10%] right-[-10%] w-[35rem] h-[35rem] bg-purple-600/10 rounded-full blur-[120px] animate-pulse duration-[6000ms]"></div>
+    {/* <div className="absolute top-[-20%] left-[-10%] w-[35rem] h-[35rem] bg-blue-600/10 rounded-full blur-[140px] animate-pulse duration-[8000ms]"></div> */}
+    {/* <div className="absolute bottom-[-10%] right-[-10%] w-[35rem] h-[35rem] bg-purple-600/10 rounded-full blur-[120px] animate-pulse duration-[6000ms]"></div> */}
 
     <div className="max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-12 relative z-10">
       
@@ -69,7 +68,7 @@ export const Hero = () => (
         <div className="relative animate-bounce [animation-duration:6s] ease-in-out w-full max-w-sm">
           
           {/* Neon Glow sawirka ka dambeeya */}
-          <div className="absolute inset-4 bg-gradient-to-tr from-blue-500 to-purple-500 opacity-20 rounded-3xl blur-3xl animate-pulse duration-[4000ms]"></div>
+          <div className="absolute inset-4 bg-gradient-to-tr from-blue-200 to-purple-500 opacity-20 rounded-3xl blur-3xl animate-pulse duration-[4000ms]"></div>
           
           {/* 💻 SAWIRKA CUSUB: ElectroVibe Ecosystem Asset */}
           <img 

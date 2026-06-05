@@ -31,13 +31,13 @@ function App() {
         </main>
 
         {/* Footer */}
-       <footer className="bg-white dark:bg-slate-950 text-slate-600 dark:text-slate-400 border-t border-slate-200 dark:border-slate-850 text-sm">
+       <footer className="bg-slate-800 dark:bg-slate-950 text-slate-100 dark:text-slate-400 border-t border-slate-200 dark:border-slate-850 text-sm">
   {/* Qaybta Sare ee Footer-ka */}
   <div className="max-w-7xl mx-auto px-4 py-12 grid grid-cols-1 md:grid-cols-4 gap-8">
     
     {/* Qaybta 1aad: Ku saabsan Dukaanka */}
     <div className="space-y-4">
-      <h3 className="text-base font-bold text-slate-900 dark:text-white uppercase tracking-wider">
+      <h3 className="text-base font-bold text-slate-100 dark:text-white uppercase tracking-wider">
         🛒 E-Zone Electronics
       </h3>
       <p className="text-xs leading-relaxed">
@@ -47,7 +47,7 @@ function App() {
 
     {/* Qaybta 2aad: Alaabta (Products) */}
     <div className="space-y-3">
-      <h4 className="text-xs font-black text-slate-900 dark:text-white uppercase tracking-wider">Alaabta</h4>
+      <h4 className="text-xs font-black text-slate-100 dark:text-white uppercase tracking-wider">Alaabta</h4>
       <ul className="space-y-2 text-xs">
         <li><a href="#laptops" className="hover:text-blue-500 transition-colors">Laptops & PC</a></li>
         <li><a href="#phones" className="hover:text-blue-500 transition-colors">Smartphones</a></li>
@@ -57,7 +57,7 @@ function App() {
 
     {/* Qaybta 3aad: Taageerada (Support) */}
     <div className="space-y-3">
-      <h4 className="text-xs font-black text-slate-900 dark:text-white uppercase tracking-wider">Taageerada</h4>
+      <h4 className="text-xs font-black text-slate-100 dark:text-white uppercase tracking-wider">Taageerada</h4>
       <ul className="space-y-2 text-xs">
         <li><a href="#contact" className="hover:text-blue-500 transition-colors">Nala Soo Xiriir</a></li>
         <li><a href="#faq" className="hover:text-blue-500 transition-colors">Su'aalaha Badanaa La Isweydiiyo</a></li>
@@ -67,7 +67,7 @@ function App() {
 
     {/* Qaybta 4aad: Sharciga (Legal) */}
     <div className="space-y-3">
-      <h4 className="text-xs font-black text-slate-900 dark:text-white uppercase tracking-wider">Shuruucda</h4>
+      <h4 className="text-xs font-black text-slate-100 dark:text-white uppercase tracking-wider">Shuruucda</h4>
       <ul className="space-y-2 text-xs">
         <li><a href="#privacy" className="hover:text-blue-500 transition-colors">Ilaalinta Xogta (Privacy Policy)</a></li>
         <li><a href="#terms" className="hover:text-blue-500 transition-colors">Shuruudaha Isticmaalka</a></li>
@@ -77,7 +77,7 @@ function App() {
   </div>
 
   {/* Qaybta Hoose ee Xuquuqda (Copyright) */}
-  <div className="border-t border-slate-100 dark:border-slate-900 py-6 text-center text-xs text-slate-400 dark:text-slate-500">
+  <div className="border-t border-slate-100 dark:border-slate-900 py-6 text-center text-xs text-slate-100 dark:text-slate-500">
     <div className="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row justify-between items-center gap-4">
       <p>© {new Date().getFullYear()} E-Zone Electronics. All rights reserved.</p>
       {/* <p className="text-[11px]">Built with React and Tailwind CSS</p> */}
